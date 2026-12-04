@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1f5f99">
+<link rel="manifest" href="/static/manifest.json">
+<link rel="icon" href="/static/icone.svg">
+<link rel="stylesheet" href="/static/app.css">
+<title>Caixa · Cantina AD Catedral Baleia</title>
+</head>
+<body>
+<header><h1>Caixa</h1><nav><a href="/menu">Início</a> <button id="sair" type="button">Sair</button></nav></header>
+<main>
+  <section id="tela-pedido">
+    <h2>Toque nos produtos do pedido</h2>
+    <div id="produtos" class="produtos" aria-label="Cardápio"></div>
+    <div class="resumo cartao">
+      <h3>Pedido</h3>
+      <div id="itens"><p class="vazio">Nenhum produto escolhido.</p></div>
+      <p class="total">Total: <span id="total">R$ 0,00</span></p>
+      <p id="rotulo-pagamento"><strong>Forma de pagamento</strong></p>
+      <div class="pagamento" role="group" aria-labelledby="rotulo-pagamento">
+        <button type="button" data-pagamento="dinheiro" aria-pressed="false">💵 Dinheiro</button>
+        <button type="button" data-pagamento="pix" aria-pressed="false">⚡ Pix</button>
+        <button type="button" data-pagamento="cartao" aria-pressed="false">💳 Cartão</button>
+      </div>
+      <div id="erro" class="erro oculto" role="alert"></div>
+      <p><button id="limpar" type="button">Limpar</button>
+         <button id="confirmar" class="primario" type="button">Confirmar pedido</button></p>
+    </div>
+  </section>
+  <section id="tela-senha" class="cartao oculto" aria-live="assertive">
+    <p>Pedido confirmado! Entregue esta senha ao cliente:</p>
+    <p class="senha-grande" id="senha"></p>
+    <p id="resumo-senha"></p>
+    <p><button id="novo" class="primario" type="button">Novo pedido</button></p>
+  </section>
+</main>
+<script type="module" src="/static/caixa.js"></script>
+</body>
+</html>

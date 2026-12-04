@@ -1,0 +1,10 @@
+{
+  "name": "Cantina AD Catedral Baleia",
+  "short_name": "Cantina",
+  "start_url": "/menu",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#1f5f99",
+  "lang": "pt-BR",
+  "icons": [{ "src": "/static/icone.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1f5f99">
+<link rel="manifest" href="/static/manifest.json">
+<link rel="icon" href="/static/icone.svg">
+<link rel="stylesheet" href="/static/app.css">
+<title>Entrar · Cantina AD Catedral Baleia</title>
+</head>
+<body>
+<header><h1>Cantina AD Catedral Baleia</h1></header>
+<main>
+  <form id="form-login" class="cartao" novalidate>
+    <h2>Entrar</h2>
+    <p>Digite o PIN da equipe da cantina.</p>
+    <label for="pin">PIN da equipe</label>
+    <input id="pin" name="pin" type="password" inputmode="numeric" autocomplete="current-password" required>
+    <div id="erro" class="erro oculto" role="alert"></div>
+    <p><button class="primario" type="submit">Entrar</button></p>
+  </form>
+</main>
+<script type="module" src="/static/login.js"></script>
+</body>
+</html>

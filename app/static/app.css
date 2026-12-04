@@ -1,0 +1,62 @@
+:root {
+  --azul: #1f5f99; --azul-escuro: #154670; --fundo: #f4f6f8; --texto: #1b1f23;
+  --cinza: #5b6670; --borda: #c9d1d9; --amarelo: #fff4cc; --amarelo-borda: #8a6d00;
+  --vermelho: #fde2e1; --vermelho-borda: #a4161a; --verde: #dff3e4; --verde-borda: #1d6b34;
+  font-size: 18px;
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--fundo); color: var(--texto); line-height: 1.4; }
+header { background: var(--azul); color: #fff; padding: 12px 16px; display: flex;
+  align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+header h1 { font-size: 1.2rem; margin: 0; }
+header a, header button { color: #fff; }
+main { max-width: 960px; margin: 0 auto; padding: 16px; }
+button, .botao { min-height: 48px; min-width: 48px; padding: 10px 16px; font-size: 1rem;
+  border-radius: 10px; border: 2px solid var(--azul); background: #fff; color: var(--azul-escuro);
+  font-weight: 600; cursor: pointer; text-decoration: none; display: inline-flex;
+  align-items: center; justify-content: center; gap: 8px; }
+button.primario, .botao.primario { background: var(--azul); color: #fff; }
+button:disabled { opacity: .55; cursor: not-allowed; }
+header button { background: transparent; border-color: #fff; }
+:focus-visible { outline: 4px solid #f2a900; outline-offset: 2px; }
+label { font-weight: 600; display: block; margin-bottom: 6px; }
+input { font-size: 1.4rem; min-height: 48px; padding: 8px 12px; width: 100%;
+  border: 2px solid var(--borda); border-radius: 10px; letter-spacing: .2em; }
+.erro { background: var(--vermelho); border: 2px solid var(--vermelho-borda); color: #6a0d10;
+  padding: 10px 12px; border-radius: 10px; margin: 12px 0; }
+.oculto { display: none !important; }
+.cartao { background: #fff; border: 2px solid var(--borda); border-radius: 12px; padding: 16px; }
+.menu { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.menu a { font-size: 1.3rem; min-height: 120px; flex-direction: column; }
+.menu a span.icone { font-size: 2rem; }
+.produtos { display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.produto { flex-direction: column; min-height: 96px; text-align: center; position: relative; }
+.produto .preco { font-weight: 400; color: var(--cinza); }
+.produto .qtd { position: absolute; top: 6px; right: 8px; background: var(--azul); color: #fff;
+  border-radius: 999px; min-width: 32px; padding: 2px 8px; font-size: .9rem; }
+.resumo { position: sticky; bottom: 0; background: #fff; border-top: 2px solid var(--borda);
+  padding: 12px 16px; margin: 16px -16px -16px; }
+.linha-item { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 0; }
+.pagamento { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0; }
+.pagamento button[aria-pressed="true"] { background: var(--azul); color: #fff; }
+.total { font-size: 1.5rem; font-weight: 700; }
+.senha-grande { font-size: 4rem; font-weight: 800; text-align: center; letter-spacing: .05em; }
+.fila { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+.pedido { border-width: 3px; }
+.pedido h3 { font-size: 2rem; margin: 0 0 4px; }
+.pedido ul { padding-left: 20px; margin: 8px 0; font-size: 1.15rem; }
+.pedido.aguardando { background: var(--amarelo); border-color: var(--amarelo-borda); }
+.pedido.atrasado { background: var(--vermelho); border-color: var(--vermelho-borda); }
+.status { font-weight: 700; }
+.chamados { display: flex; gap: 8px; flex-wrap: wrap; }
+.chamado { background: var(--verde); border: 2px solid var(--verde-borda); border-radius: 10px;
+  padding: 6px 12px; font-size: 1.4rem; font-weight: 700; }
+.aviso { background: var(--azul); color: #fff; padding: 10px 14px; border-radius: 10px;
+  font-weight: 700; margin-bottom: 12px; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid var(--borda); }
+th { background: #e8eef4; }
+.numeros { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); margin-bottom: 16px; }
+.numero strong { display: block; font-size: 1.8rem; }
+.vazio { color: var(--cinza); font-style: italic; }
