@@ -1,0 +1,4 @@
+# Copie para um arquivo chamado .env e preencha. O .env nunca vai para o GitHub.
+CANTINA_PIN_HASH=cole-aqui-o-resultado-de-scripts/gerar_hash_pin.py
+CANTINA_DB=cantina.db
+CANTINA_ENV=producao
