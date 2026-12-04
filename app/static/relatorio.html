@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1f5f99">
+<link rel="manifest" href="/static/manifest.json">
+<link rel="icon" href="/static/icone.svg">
+<link rel="stylesheet" href="/static/app.css">
+<title>Relatório · Cantina AD Catedral Baleia</title>
+</head>
+<body>
+<header><h1>Relatório do dia</h1><nav><a href="/menu">Início</a> <button id="sair" type="button">Sair</button></nav></header>
+<main>
+  <form id="form-data" class="cartao">
+    <label for="data">Dia</label>
+    <input id="data" type="date" required>
+    <p><button class="primario" type="submit">Ver relatório</button></p>
+  </form>
+  <div id="erro" class="erro oculto" role="alert"></div>
+  <section id="resultado" class="oculto">
+    <div class="numeros">
+      <div class="cartao numero">Pedidos<strong id="n-pedidos"></strong></div>
+      <div class="cartao numero">Total arrecadado<strong id="n-total"></strong></div>
+      <div class="cartao numero">Tempo médio até pronto<strong id="n-tempo"></strong></div>
+    </div>
+    <h2 id="t-produtos">Vendas por produto</h2>
+    <table aria-labelledby="t-produtos"><thead><tr><th scope="col">Produto</th><th scope="col">Quantidade</th><th scope="col">Valor</th></tr></thead><tbody id="produtos"></tbody></table>
+    <h2 id="t-pagamento">Por forma de pagamento</h2>
+    <table aria-labelledby="t-pagamento"><thead><tr><th scope="col">Forma</th><th scope="col">Pedidos</th><th scope="col">Valor</th></tr></thead><tbody id="pagamentos"></tbody></table>
+  </section>
+</main>
+<script type="module" src="/static/relatorio.js"></script>
+</body>
+</html>
