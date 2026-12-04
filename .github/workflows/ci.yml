@@ -17,4 +17,4 @@ jobs:
       - name: Instalar dependências
         run: pip install -r requirements-dev.txt
       - name: Rodar testes
-        run: python -m pytest -v
+        run: python -m pytest -v --cov=app --cov-report=term-missing
