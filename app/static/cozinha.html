@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1f5f99">
+<link rel="manifest" href="/static/manifest.json">
+<link rel="icon" href="/static/icone.svg">
+<link rel="stylesheet" href="/static/app.css">
+<title>Cozinha · Cantina AD Catedral Baleia</title>
+</head>
+<body>
+<header><h1>Cozinha</h1><nav><a href="/menu">Início</a> <button id="sair" type="button">Sair</button></nav></header>
+<main>
+  <div id="aviso" class="aviso oculto" role="status" aria-live="polite"></div>
+  <div id="conexao" class="erro oculto" role="alert">Sem conexão com o servidor. Tentando reconectar…</div>
+  <h2>Pedidos para preparar <span id="contador"></span></h2>
+  <div id="fila" class="fila"><p class="vazio">Nenhum pedido aguardando.</p></div>
+  <h2>Senhas chamadas</h2>
+  <div id="chamados" class="chamados"><p class="vazio">Nenhuma senha chamada ainda.</p></div>
+  <p><button id="som" type="button" aria-pressed="false">🔔 Ativar som de aviso</button></p>
+</main>
+<script type="module" src="/static/cozinha.js"></script>
+</body>
+</html>
